@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .job_form {
+            background-color: rgb(250, 241, 229);
+        }
+
+        .note {
+            position: sticky;
+            border: 1px dashed red;
+            text-align: center;
+            top: 0;
+            background-color: rgb(250, 241, 229);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom border-dark mb-2 p-3">
+            <div class="container-fluid">
+                <a class=" fw-bold navbar-brand text-primary" href="index.html">Hiring Hub</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Premium</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex gap-3" role="search">
+                        <button class="btn btn-outline-dark px-3" type="submit">Demo</button>
+                        <button class="btn btn-dark px-3" type="submit">Log in</button>
+                        <button class="btn btn-dark px-3" type="submit">Sign up</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="alert alert-primary text-center" role="alert">
+        The application you are submitting will directly redirect to the respective organization.
+    </div>
+    <div class="note my-3">
+        <marquee behavior="" direction="right" class="text-danger">Applying without logging in does not preserve any
+            history of the jobs you have applied for. </marquee>
+    </div>
+
+
+
+    <div class="container mb-5">
+        <form action="" class="form-control needs-validation p-3 job_form" novalidate>
+            <h3 class="text-center p-2">Apply for your favourite job</h3>
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Email address</label>
+                <input type="email" placeholder="Enter your email id" class="form-control" id="exampleInputEmail1"
+                    aria-describedby="emailHelp">
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+                <div class="invalid-feedback">
+                    Enter a valid email id
+                </div>
+            </div>
+            <div class="my-3">
+                <label for="select">Job Role</label>
+                <select class="form-select my-3" aria-label="Default select example" required>
+                    <option value="1">SEO</option>
+                    <option value="2">Junior Python Developer</option>
+                    <option value="3">Data Analyst</option>
+                    <option value="4">UI/UX Designer</option>
+                    <option value="5">Front end Developer</option>
+                </select>
+            </div>
+            <div class="my-3">
+                <label for="select">Company</label>
+                <select class="form-select my-3" aria-label="Default select example" required>
+                    <option value="1">Google</option>
+                    <option value="2">Microsoft</option>
+                    <option value="3">Zoho</option>
+                    <option value="4">Accenture</option>
+                    <option value="5">Cognizant</option>
+                </select>
+            </div>
+            <div class="my-3">
+                <label for="formFile" class="form-label">Upload your updated resume</label>
+                <input class="form-control" type="file" id="formFile" required>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-dark px-3 w-100">Submit</button>
+            </div>
+        </form>
+    </div>
+    <script>
+(() => {
+  'use strict'
+  const forms = document.querySelectorAll('.needs-validation')
+
+  Array.from(forms).forEach(form => {
+    form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+      }
+      form.classList.add('was-validated')
+    }, false)
+  })
+})()
+</script>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+
+</html>
